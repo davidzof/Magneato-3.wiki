@@ -1,0 +1,6 @@
+# Welcome to the Magneato-3 wiki!
+
+## Table of Contents
+
+* [[Creating Templates]]
+* [[Backup and Restore]]
