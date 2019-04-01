@@ -4,3 +4,4 @@
 
 * [[Creating Templates]]
 * [[Backup and Restore]]
+* [[GPX Data]]
