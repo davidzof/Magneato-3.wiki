@@ -2,6 +2,7 @@
 
 ## Table of Contents
 
+* [[ElasticSearch Configuration]]
 * [[Creating Templates]]
 * [[Backup and Restore]]
 * [[Permissions]]
