@@ -1,4 +1,4 @@
-#Configuring ElasticSearch in Magneato
+# Configuring ElasticSearch in Magneato
 
 Magneato uses JSON as it's native format. The same format used by ElasticSearch. In theory after custom templates are created there is nothing to do as Elastic will consume the data and auto discover field types and this does work. In practise search should be turned for optimum performance.
 
